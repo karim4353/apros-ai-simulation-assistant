@@ -1,0 +1,15 @@
+import torch
+import torch.nn as nn
+
+class MLPSurrogate(nn.Module):
+    def __init__(self, in_dim, out_dim, hidden=128):
+        super().__init__()
+        self.net = nn.Sequential(
+            nn.Linear(in_dim, hidden),
+            nn.ReLU(),
+            nn.Linear(hidden, max(8, hidden//2)),
+            nn.ReLU(),
+            nn.Linear(max(8, hidden//2), out_dim)
+        )
+    def forward(self, x):
+        return self.net(x)

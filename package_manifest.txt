@@ -1,0 +1,13 @@
+README.md — project overview, safety notice, quickstart
+LICENSE — MIT license
+.gitignore — git ignore rules
+docs/ — thesis and project documentation
+notebooks/ — demo and experiment notebooks
+src/ — Python package with surrogate, optimizer, adapter
+surrogate/ — synthetic simulator and datasets
+experiments/ — experiment scripts & results
+thesis/ — LaTeX draft & slides
+environment/ — Dockerfile & requirements
+ci/ — GitHub Actions workflows & helpers
+tools/ — helper scripts
+tests/ — unit/integration tests

@@ -1,0 +1,2 @@
+data_csv: surrogate/data/train.csv
+n_samples: 200
